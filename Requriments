@@ -1,0 +1,7 @@
+Dataset: [LeapGestRecog on Kaggle](https://www.kaggle.com/gti-upm/leapgestrecog) by GTI-UPM
+numpy
+opencv-python
+matplotlib
+scikit-learn
+tensorflow
+kagglehub
